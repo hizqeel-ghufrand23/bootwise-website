@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Answer preference questions and receive one best-match boot style." name="description">
+        <meta content="#4a3022" name="theme-color">
+        <title>Take the Quiz | BOOTWISE</title>
+        <link href="style.css" rel="stylesheet">
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <header class="site-header">
+            <a aria-label="BOOTWISE home" class="brand" href="index.html"><span class="brand-name">BOOTWISE</span><span class="brand-tagline">FIND YOUR FOOTING</span></a>
+            <button aria-controls="main-navigation" aria-expanded="false" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true">☰</span><span class="visually-hidden">Toggle navigation</span></button>
+            <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="find-your-boots.html">Find Your Boots</a>
+                <a href="explore-boots.html">Explore Boots</a>
+                <a href="beginner-guide.html">Beginner's Guide</a>
+                <a href="boot-care.html">Boot Care</a>
+                <a aria-current="page" href="quiz.html">Take the Quiz</a>
+            </nav>
+        </header>
+        <main id="main-content">
+            <section class="page-intro page-intro-dark">
+                <p class="eyebrow">
+                    A PERSONAL STYLE GUIDE
+                </p>
+                <h1>
+                    FIND YOUR
+                    <br>
+                    <span>BOOT.</span>
+                </h1>
+                <p class="page-lead">
+                    Answer five quick questions about your preferences and how you plan to wear your boots. BOOTWISE will suggest one style to explore.
+                </p>
+            </section>
+            <section class="section quiz-page-section">
+                <div class="quiz-shell">
+                    <div class="quiz-intro" id="quiz-start" style="--quiz-image:url('images/quiz/quiz-background.jpg')">
+                        <p class="eyebrow">
+                            BOOTWISE STYLE QUIZ
+                        </p>
+                        <h2>
+                            Let's find your match.
+                        </h2>
+                        <p>
+                            This is a general style suggestion based on your answers, not a professional fitting or safety assessment.
+                        </p>
+                        <button class="button button-light quiz-start-button" id="start-quiz" type="button">Start the Quiz </button>
+                    </div>
+                    <form id="quiz-form" class="quiz-form" hidden="">
+                        <div class="quiz-progress-row">
+                            <span id="question-count">QUESTION 1 OF 5</span>
+                            <span id="progress-percent">20%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" id="progress-track">
+                            <span id="progress-fill"></span>
+                        </div>
+                        <fieldset class="quiz-question" id="question-container">
+                            <legend>Which boot style do you like most?</legend>
+                        </fieldset>
+                        <p class="quiz-error" hidden="" id="quiz-error" role="alert">
+                            Please choose an answer before continuing.
+                        </p>
+                        <div class="quiz-controls">
+                            <button class="button button-outline" disabled="" id="back-question" type="button">← Back</button>
+                            <button class="button button-dark" id="next-question" type="button">Next →</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <a class="footer-brand" href="index.html">BOOTWISE</a>
+            <p>
+                Find Your Footing.
+            </p>
+            <p class="footer-note">
+                Beginner-friendly information about boot styles, fit, materials, and care.
+            </p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+            </div>
+            <a class="back-top" href="#main-content">Back to top ↑</a>
+        </footer>
+    </body>
+</html>
