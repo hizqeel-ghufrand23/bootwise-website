@@ -1,116 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="Choose boots by intended use or personal style." name="description">
-        <meta content="#4a3022" name="theme-color">
-        <title>Find Your Boots | BOOTWISE</title>
-        <link href="style.css" rel="stylesheet">
-        <script defer="" src="script.js"></script>
-    </head>
-    <body>
-        <a class="skip-link" href="#main-content">Skip to main content</a>
-        <header class="site-header">
-            <a aria-label="BOOTWISE home" class="brand" href="index.html"><span class="brand-name">BOOTWISE</span><span class="brand-tagline">FIND YOUR FOOTING</span></a>
-            <button aria-controls="main-navigation" aria-expanded="false" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true">☰</span><span class="visually-hidden">Toggle navigation</span></button>
-            <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a aria-current="page" href="find-your-boots.html">Find Your Boots</a>
-                <a href="explore-boots.html">Explore Boots</a>
-                <a href="beginner-guide.html">Beginner's Guide</a>
-                <a href="boot-care.html">Boot Care</a>
-                <a href="quiz.html">Take the Quiz</a>
-            </nav>
-        </header>
-        <main id="main-content">
-            <section class="page-intro">
-                <p class="eyebrow">
-                    START WITH YOUR NEEDS
-                </p>
-                <h1>
-                    FIND YOUR
-                    <br>
-                    <span>BOOTS.</span>
-                </h1>
-                <p class="page-lead">
-                    Think about how you will use your boots and the look you like.
-                </p>
-            </section>
-            <section class="section find-section">
-                <div class="section-heading compact-heading">
-                    <h2>
-                        Choose by Use
-                        <span class="heading-dot">.</span>
-                    </h2>
-                    <p class="section-intro">
-                        What do you need your boots for? Hover over a choice to preview the type of footwear.
-                    </p>
-                </div>
-                <div class="use-card-grid">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Explore boot suggestions based on your needs, activities, and personal style." name="description">
+    <meta content="#4a3022" name="theme-color">
+    <title>Boot Suggestions | BOOTWISE</title>
+    <link href="style.css" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
 
-    <a class="use-card" href="explore-boots.html#chelsea-boots" style="--use-image:url('images/find/use-everyday.jpg')">
-        <span class="use-card-copy">
-            <strong>Everyday</strong>
-            <span>For daily outfits, campus, and casual plans.</span>
-        </span>
-    </a>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <a class="use-card" href="explore-boots.html#work-boots" style="--use-image:url('images/find/use-work.jpg')">
-        <span class="use-card-copy">
-            <strong>Work</strong>
-            <span>For workwear and demanding tasks. Check whether protective footwear is required.</span>
-        </span>
-    </a>
+    <header class="site-header">
+        <a aria-label="BOOTWISE home" class="brand" href="index.html">
+            <span class="brand-name">BOOTWISE</span>
+            <span class="brand-tagline">FIND YOUR FOOTING</span>
+        </a>
 
-    <a class="use-card" href="explore-boots.html#hiking-boots" style="--use-image:url('images/find/use-outdoor.jpg')">
-        <span class="use-card-copy">
-            <strong>Outdoor</strong>
-            <span>For trails, walking, and outdoor activities.</span>
-        </span>
-    </a>
+        <button aria-controls="main-navigation" aria-expanded="false"
+            class="menu-toggle" id="menu-toggle" type="button">
+            <span aria-hidden="true">☰</span>
+            <span class="visually-hidden">Toggle navigation</span>
+        </button>
 
-</div>
-            </section>
-            <section class="section light find-section">
-                <div class="section-heading compact-heading">
-                    <h2>
-                        Choose by Style
-                        <span class="heading-dot">.</span>
-                    </h2>
-                    <p class="section-intro">
-                        Which look feels most like you?
-                    </p>
-                </div>
-                <div class="style-choice-grid">
-                    <a class="style-choice" href="boots/chelsea-boots.html"><span aria-hidden="true" class="style-shape shape-0"></span><strong>Classic</strong><span>Clean, timeless, and versatile.</span></a>
-                    <a class="style-choice" href="boots/chukka-desert-boots.html"><span aria-hidden="true" class="style-shape shape-1"></span><strong>Casual</strong><span>Relaxed and easy to wear.</span></a>
-                    <a class="style-choice" href="boots/combat-boots.html"><span aria-hidden="true" class="style-shape shape-2"></span><strong>Rugged</strong><span>Bold, sturdy, and practical.</span></a>
-                    <a class="style-choice" href="boots/western-boots.html"><span aria-hidden="true" class="style-shape shape-3"></span><strong>Western</strong><span>Distinctive details and heritage character.</span></a>
-                </div>
-            </section>
-            <section class="bottom-cta">
-                <p class="eyebrow">
-                    NEED A LITTLE GUIDANCE?
-                </p>
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a aria-current="page" href="find-your-boots.html">Boot Suggestions</a>
+            <a href="explore-boots.html">Explore Boots</a>
+            <a href="beginner-guide.html">Beginner's Guide</a>
+            <a href="boot-care.html">Boot Care</a>
+            <a href="quiz.html">Take the Quiz</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+            <p class="eyebrow">
+                YOUR GUIDE TO THE RIGHT BOOTS
+            </p>
+
+            <h1>
+                BOOT
+                <br>
+                <span>SUGGESTIONS.</span>
+            </h1>
+
+            <p class="page-lead">
+                Explore boot suggestions based on how you plan to use them
+                and the style that best matches your personality.
+            </p>
+        </section>
+
+        <!-- Suggestions by Use -->
+        <section class="section find-section">
+            <div class="section-heading compact-heading">
                 <h2>
-                    Let the quiz help you explore.
+                    Choose by Use
+                    <span class="heading-dot">.</span>
                 </h2>
-                <a class="button button-light" href="quiz.html">Take the Quiz ↗</a>
-            </section>
-        </main>
-        <footer class="site-footer">
-            <a class="footer-brand" href="index.html">BOOTWISE</a>
-            <p>
-                Find Your Footing.
-            </p>
-            <p class="footer-note">
-                Beginner-friendly information about boot styles, fit, materials, and care.
-            </p>
-            <div class="footer-links">
-                <a href="index.html">Home</a>
+
+                <p class="section-intro">
+                    Start with your everyday needs. Select a category
+                    to explore boot styles suited to different activities.
+                </p>
             </div>
-            <a class="back-top" href="#main-content">Back to top ↑</a>
-        </footer>
-    </body>
+
+            <div class="use-card-grid">
+
+                <a class="use-card"
+                    href="explore-boots.html#chelsea-boots"
+                    style="--use-image:url('images/find/use-everyday.jpg')">
+                    <span class="use-card-copy">
+                        <strong>Everyday</strong>
+                        <span>For daily outfits, campus, and casual plans.</span>
+                    </span>
+                </a>
+
+                <a class="use-card"
+                    href="explore-boots.html#work-boots"
+                    style="--use-image:url('images/find/use-work.jpg')">
+                    <span class="use-card-copy">
+                        <strong>Work</strong>
+                        <span>For workwear and demanding tasks. Check whether protective footwear is required.</span>
+                    </span>
+                </a>
+
+                <a class="use-card"
+                    href="explore-boots.html#hiking-boots"
+                    style="--use-image:url('images/find/use-outdoor.jpg')">
+                    <span class="use-card-copy">
+                        <strong>Outdoor</strong>
+                        <span>For trails, walking, and outdoor activities.</span>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Suggestions by Style -->
+        <section class="section light find-section">
+            <div class="section-heading compact-heading">
+                <h2>
+                    Choose by Style
+                    <span class="heading-dot">.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Explore different boot styles and find a look
+                    that reflects your personal preference.
+                </p>
+            </div>
+
+            <div class="style-choice-grid">
+
+                <a class="style-choice" href="boots/chelsea-boots.html">
+                    <span aria-hidden="true" class="style-shape shape-0"></span>
+                    <strong>Classic</strong>
+                    <span>Clean, timeless, and versatile.</span>
+                </a>
+
+                <a class="style-choice" href="boots/chukka-desert-boots.html">
+                    <span aria-hidden="true" class="style-shape shape-1"></span>
+                    <strong>Casual</strong>
+                    <span>Relaxed and easy to wear.</span>
+                </a>
+
+                <a class="style-choice" href="boots/combat-boots.html">
+                    <span aria-hidden="true" class="style-shape shape-2"></span>
+                    <strong>Rugged</strong>
+                    <span>Bold, sturdy, and practical.</span>
+                </a>
+
+                <a class="style-choice" href="boots/western-boots.html">
+                    <span aria-hidden="true" class="style-shape shape-3"></span>
+                    <strong>Western</strong>
+                    <span>Distinctive details and heritage character.</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Quiz Call to Action -->
+        <section class="bottom-cta">
+            <p class="eyebrow">
+                NEED A LITTLE GUIDANCE?
+            </p>
+
+            <h2>
+                Let the quiz help you explore.
+            </h2>
+
+            <a class="button button-light" href="quiz.html">
+                Take the Quiz ↗
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">BOOTWISE</a>
+
+        <p>
+            Find Your Footing.
+        </p>
+
+        <p class="footer-note">
+            Beginner-friendly information about boot styles, fit,
+            materials, and care.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+        </div>
+
+        <a class="back-top" href="#main-content">Back to top ↑</a>
+    </footer>
+
+</body>
 </html>
