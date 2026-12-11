@@ -1,176 +1,179 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="Browse seven boot categories and open detailed style guides." name="description">
-        <meta content="#4a3022" name="theme-color">
-        <title>Explore Boots | BOOTWISE</title>
-        <link href="style.css" rel="stylesheet">
-        <script defer="" src="script.js"></script>
-    </head>
-    <body>
-        <a class="skip-link" href="#main-content">Skip to main content</a>
-        <header class="site-header">
-            <a aria-label="BOOTWISE home" class="brand" href="index.html"><span class="brand-name">BOOTWISE</span><span class="brand-tagline">FIND YOUR FOOTING</span></a>
-            <button aria-controls="main-navigation" aria-expanded="false" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true">☰</span><span class="visually-hidden">Toggle navigation</span></button>
-            <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="find-your-boots.html">Find Your Boots</a>
-                <a aria-current="page" href="explore-boots.html">Explore Boots</a>
-                <a href="beginner-guide.html">Beginner's Guide</a>
-                <a href="boot-care.html">Boot Care</a>
-                <a href="quiz.html">Take the Quiz</a>
-            </nav>
-        </header>
-        <main id="main-content">
-            <section class="page-intro page-intro-dark">
-                <p class="eyebrow">
-                    GET TO KNOW THE STYLES
-                </p>
-                <h1>
-                    EXPLORE
-                    <br>
-                    <span>BOOTS.</span>
-                </h1>
-                <p class="page-lead">
-                    Every boot has its own shape, construction, and purpose. Choose a category to learn more.
-                </p>
-            </section>
-            <section class="section">
-                <div class="section-heading">
-                    <h2>
-                        The Boot Directory
-                        <span class="heading-dot">.</span>
-                    </h2>
-                    <p class="section-intro">
-                        Select a card to open a dedicated overview with details, history where available, styling ideas, and buying considerations.
-                    </p>
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Browse seven boot categories in the BOOTWISE boot directory." name="description">
+    <meta content="#4a3022" name="theme-color">
+    <title>Boot Directory | BOOTWISE</title>
+    <link href="style.css" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a aria-label="BOOTWISE home" class="brand" href="index.html">
+            <span class="brand-name">BOOTWISE</span>
+            <span class="brand-tagline">FIND YOUR FOOTING</span>
+        </a>
+
+        <button aria-controls="main-navigation" aria-expanded="false"
+            class="menu-toggle" id="menu-toggle" type="button">
+            <span aria-hidden="true">☰</span>
+            <span class="visually-hidden">Toggle navigation</span>
+        </button>
+
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="find-your-boots.html">Boot Suggestions</a>
+            <a aria-current="page" href="explore-boots.html">Boot Directory</a>
+            <a href="beginner-guide.html">Beginner's Guide</a>
+            <a href="boot-care.html">Boot Care</a>
+            <a href="quiz.html">Take the Quiz</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Boot Directory Introduction -->
+        <section class="page-intro page-intro-dark">
+            <h1>
+                BOOT
+                <br>
+                <span>DIRECTORY.</span>
+            </h1>
+        </section>
+
+        <!-- Boot Categories -->
+        <section class="section">
+            <div class="boot-grid">
+
+                <a class="boot-card" href="boots/chelsea-boots.html" id="chelsea-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/chelsea-boots.jpg"
+                        alt="Chelsea boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">EVERYDAY CLASSIC</span>
+                        <strong>Chelsea Boots</strong>
+                        <span>Close-fitting, ankle-length slip-on boots with elastic side panels.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/chukka-desert-boots.html" id="chukka-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/chukka-desert-boots.jpg"
+                        alt="Chukka and desert boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">RELAXED CASUAL</span>
+                        <strong>Chukka / Desert Boots</strong>
+                        <span>Simple ankle-height lace-up boots, commonly with a small number of eyelet pairs.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/western-boots.html" id="western-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/western-boots.jpg"
+                        alt="Cowboy and Western boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">HERITAGE STYLE</span>
+                        <strong>Cowboy / Western Boots</strong>
+                        <span>Distinctive pull-on boots with a shaped heel, taller shaft, and characteristic toe profiles.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/hiking-boots.html" id="hiking-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/hiking-boots.jpg"
+                        alt="Hiking boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">OUTDOOR USE</span>
+                        <strong>Hiking Boots</strong>
+                        <span>Outdoor footwear designed for trail use, traction, and support.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/work-boots.html" id="work-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/work-boots.jpg"
+                        alt="Work boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">WORKWEAR</span>
+                        <strong>Work Boots</strong>
+                        <span>Durable boots intended for work environments and demanding everyday tasks.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/combat-boots.html" id="combat-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/combat-boots.jpg"
+                        alt="Combat and lace-up boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">RUGGED STYLE</span>
+                        <strong>Combat / Lace-Up Boots</strong>
+                        <span>Structured lace-up boots with a secure fastening system and rugged appearance.</span>
+                    </span>
+                </a>
+
+                <a class="boot-card" href="boots/safety-boots.html" id="safety-boots">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/safety-boots.jpg"
+                        alt="Safety boots"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">PROTECTIVE FOOTWEAR</span>
+                        <strong>Safety Boots</strong>
+                        <span>Protective footwear selected for specific workplace hazards and safety requirements.</span>
+                    </span>
+                </a>
+
+                <div class="boot-card coming-card">
+                    <img
+                        class="boot-card-photo"
+                        src="images/boots/more-boot-styles.jpg"
+                        alt="Additional boot styles"
+                    >
+                    <span class="boot-card-info">
+                        <span class="boot-card-type">FUTURE EXPANSION</span>
+                        <strong>More Types Coming Soon</strong>
+                        <span>The guide can expand with more boot styles in the future.</span>
+                    </span>
                 </div>
-                
-<div class="boot-grid">
 
-    <a class="boot-card" href="boots/chelsea-boots.html" id="chelsea-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/chelsea-boots.jpg"
-            alt="Chelsea boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">EVERYDAY CLASSIC</span>
-            <strong>Chelsea Boots</strong>
-            <span>Close-fitting, ankle-length slip-on boots with elastic side panels.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/chukka-desert-boots.html" id="chukka-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/chukka-desert-boots.jpg"
-            alt="Chukka and desert boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">RELAXED CASUAL</span>
-            <strong>Chukka / Desert Boots</strong>
-            <span>Simple ankle-height lace-up boots, commonly with a small number of eyelet pairs.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/western-boots.html" id="western-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/western-boots.jpg"
-            alt="Cowboy and Western boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">HERITAGE STYLE</span>
-            <strong>Cowboy / Western Boots</strong>
-            <span>Distinctive pull-on boots with a shaped heel, taller shaft, and characteristic toe profiles.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/hiking-boots.html" id="hiking-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/hiking-boots.jpg"
-            alt="Hiking boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">OUTDOOR USE</span>
-            <strong>Hiking Boots</strong>
-            <span>Outdoor footwear designed for trail use, traction, and support.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/work-boots.html" id="work-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/work-boots.jpg"
-            alt="Work boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">WORKWEAR</span>
-            <strong>Work Boots</strong>
-            <span>Durable boots intended for work environments and demanding everyday tasks.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/combat-boots.html" id="combat-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/combat-boots.jpg"
-            alt="Combat and lace-up boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">RUGGED STYLE</span>
-            <strong>Combat / Lace-Up Boots</strong>
-            <span>Structured lace-up boots with a secure fastening system and rugged appearance.</span>
-        </span>
-    </a>
-
-    <a class="boot-card" href="boots/safety-boots.html" id="safety-boots">
-        <img
-            class="boot-card-photo"
-            src="images/boots/safety-boots.jpg"
-            alt="Safety boots"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">PROTECTIVE FOOTWEAR</span>
-            <strong>Safety Boots</strong>
-            <span>Protective footwear selected for specific workplace hazards and safety requirements.</span>
-        </span>
-    </a>
-
-    <div class="boot-card coming-card">
-        <img
-            class="boot-card-photo"
-            src="images/boots/more-boot-styles.jpg"
-            alt="Additional boot styles"
-        >
-        <span class="boot-card-info">
-            <span class="boot-card-type">FUTURE EXPANSION</span>
-            <strong>More Types Coming Soon</strong>
-            <span>The guide can expand with more boot styles in the future.</span>
-        </span>
-    </div>
-
-</div>
-
-                </div>
-            </section>
-        </main>
-        <footer class="site-footer">
-            <a class="footer-brand" href="index.html">BOOTWISE</a>
-            <p>
-                Find Your Footing.
-            </p>
-            <p class="footer-note">
-                Beginner-friendly information about boot styles, fit, materials, and care.
-            </p>
-            <div class="footer-links">
-                <a href="index.html">Home</a>
             </div>
-            <a class="back-top" href="#main-content">Back to top ↑</a>
-        </footer>
-    </body>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">BOOTWISE</a>
+
+        <p>Find Your Footing.</p>
+
+        <p class="footer-note">
+            Beginner-friendly information about boot styles, fit, materials, and care.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+        </div>
+
+        <a class="back-top" href="#main-content">Back to top ↑</a>
+    </footer>
+</body>
 </html>
